@@ -6,6 +6,8 @@
 // Models
 export * as AccountsModel from './models/AccountsModel';
 export * as CommonModels from './models/CommonModels';
+export * as Cre6d_tjabosModel from './models/Cre6d_tjabosModel';
 
 // Services
 export * from './services/AccountsService';
+export * from './services/Cre6d_tjabosService';

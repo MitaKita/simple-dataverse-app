@@ -11,5 +11,12 @@ export const dataSourcesInfo = {
     "primaryKey": "accountid",
     "dataSourceType": "Dataverse",
     "apis": {}
+  },
+  "cre6d_tjabos": {
+    "tableId": "",
+    "version": "",
+    "primaryKey": "cre6d_tjaboid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
   }
 };

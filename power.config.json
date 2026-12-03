@@ -16,6 +16,10 @@
         "accounts": {
           "entitySetName": "accounts",
           "logicalName": "account"
+        },
+        "tjabos": {
+          "entitySetName": "cre6d_tjabos",
+          "logicalName": "cre6d_tjabo"
         }
       },
       "environmentVariableName": ""
